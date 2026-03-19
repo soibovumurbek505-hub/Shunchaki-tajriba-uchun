@@ -1,0 +1,57 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.box {
+    height: 200px;
+    width: 200px;
+    background-color: red;
+    transition: all 3s 0s linear;
+
+    animation-name: noma;
+    animation-duration: 3s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+
+}
+.box2 {
+    height: 200px;
+    width: 200px;
+    background-color: blue;
+    transition: all 3s 0s linear;
+    transform: rotate(15deg);
+    animation-name: noma1;
+    animation-duration: 3s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+
+}
+@keyframes noma1 {
+    from {
+        transform: rotate(3600deg);
+    }
+    to {
+        background-color: rgb(4, 248, 0);
+        transform: rotate(300deg);
+    }
+}
+@keyframes noma {
+    from {
+        transform: rotate(36000deg);
+    }
+    to {
+        background-color: blueviolet;
+        transform: rotate(3000deg);
+    }
+}
